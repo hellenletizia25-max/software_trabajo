@@ -1,0 +1,30 @@
+Reserva confirmada correctamente
+Error de cliente: name 'ClienteInvalidoError' is not defined
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Error de cliente: name 'ClienteInvalidoError' is not defined
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Error de cliente: name 'ClienteInvalidoError' is not defined
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
+Reserva confirmada correctamente
